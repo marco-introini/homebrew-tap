@@ -5,21 +5,21 @@
 class Certinfo < Formula
   desc "CLI tool to analyze X.509 certificates and private keys"
   homepage "https://github.com/marco-introini/certinfo"
-  version "1.3.2"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/marco-introini/certinfo/releases/download/v1.3.2/certinfo_Darwin_x86_64.tar.gz"
-      sha256 "5e8a7e8e47640d4683e7a83fdc6d5662fdd06294f43936dda91e9fc02087354d"
+      url "https://github.com/marco-introini/certinfo/releases/download/v1.4.0/certinfo_Darwin_x86_64.tar.gz"
+      sha256 "1933f44a11e80b73dc70bde8e4cd42db88d59821071f81e9cb5f9ab35d4e8a64"
 
       define_method(:install) do
         bin.install "certinfo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/marco-introini/certinfo/releases/download/v1.3.2/certinfo_Darwin_arm64.tar.gz"
-      sha256 "58a8e55b7f3c974e70015f54e29a375aaf84202369407615e7b92c15acb8ca88"
+      url "https://github.com/marco-introini/certinfo/releases/download/v1.4.0/certinfo_Darwin_arm64.tar.gz"
+      sha256 "46c7267acc13104b7c4818eb5aa684732d102d45ebdaf486578833d302c963da"
 
       define_method(:install) do
         bin.install "certinfo"
@@ -29,15 +29,15 @@ class Certinfo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/marco-introini/certinfo/releases/download/v1.3.2/certinfo_Linux_x86_64.tar.gz"
-      sha256 "36a9d1724b29cc4178796ff5ce81dc839d67c1ab54da48eaae0183eb61d04a39"
+      url "https://github.com/marco-introini/certinfo/releases/download/v1.4.0/certinfo_Linux_x86_64.tar.gz"
+      sha256 "a11f75594ca24fce4c5ae64744c9aa36156a06af6257a5726399ce30d8536528"
       define_method(:install) do
         bin.install "certinfo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/marco-introini/certinfo/releases/download/v1.3.2/certinfo_Linux_arm64.tar.gz"
-      sha256 "291f1f849a4c9e3ab609e626571079ddf88400ec6fee63224113d7589bb27ac7"
+      url "https://github.com/marco-introini/certinfo/releases/download/v1.4.0/certinfo_Linux_arm64.tar.gz"
+      sha256 "f9e9a7336a7a08f18caccd59cc26847cc7a52a2d743bf19b9a482f822c9f31bb"
       define_method(:install) do
         bin.install "certinfo"
       end
